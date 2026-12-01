@@ -1067,14 +1067,14 @@
         }
 
 
-        let walletBalance = 703507.50 // default if first time
+        let walletBalance = 1903507.50 // default if first time
 
         function loadBalance() {
             const key = getBalanceKey();
             if (!key) return;
 
             const stored = localStorage.getItem(key);
-            walletBalance = stored ? parseFloat(stored) : 703507.50;
+            walletBalance = stored ? parseFloat(stored) : 1903507.50;
         }
 
         function loadTransactions() {
@@ -1111,32 +1111,34 @@
         let currentCurrency = 'USD';
         // let profileImage = "https:/img/features-1.svg";
 
-        const BANK_ID = "#BillionaireXY1"
-        const FIXED_NAME = 'Steven Rogers';
-        const FIXED_CHECKING = 703507.50;
-        const FIXED_SAVINGS = 219950.00;
+        const BANK_ID = "#BillionaireAlex1$"
+        const FIXED_NAME = 'Alexander Bamford';
+        const FIXED_CHECKING = 1903507.50;
+        const FIXED_SAVINGS = 719950.00;
 
         // Initialize transactions with sample data
-        const DEFAULT_TRANSACTIONS = [
+         const DEFAULT_TRANSACTIONS = [
 
-            { id: 1730764800009, date: '2026-11-25', description: 'Christine Price', amount: -5200.00, category: 'Transfer', status: 'pending' },
-            // { id: 1730764800005, date: '2026-10-12', description: 'FTT - Income Tax', amount: 12804.50, category: 'Debit', status: 'failed' },
-            // { id: 1730764800005, date: '2026-10-12', description: 'Contract Agreement', amount: 500000.00, category: 'Credit', status: 'completed' },
-            { id: 1736380800003, date: '2026-05-20', description: 'Withdrawal', amount: -500.00, category: 'Debit', status: 'completed' },
-            { id: 1725667200006, date: '2026-05-15', description: 'Stamp charges', amount: -8630.50, category: 'Debit', status: 'completed' },
-            // { id: 1730764800005, date: '2026-05-02', description: 'Defence Financial and Accounting Service', amount: 1000000.00, category: 'Credit', status: 'completed' },
-            { id: 1675900800001, date: '2026-04-06', description: 'Paramount Business Jets', amount: -4300.00, category: 'Flight Payment', status: 'completed' }
+            { id: 1740764800005, date: '2026-10-20', description: 'Withdrawal', amount: 1200000.00, category: 'Debit', status: 'completed' },
+            { id: 1758320000098, date: '2026-10-15', description: 'Stock Sale Proceeds — Equity Portfolio', amount: 1261006.50, category: 'Credit', status: 'completed' },
+            { id: 1758320000081, date: '2021-11-01', description: 'Stamp charges', amount: -41520.00, category: 'Debit', status: 'completed' },
+            { id: 1758320000054, date: '2021-10-30', description: 'Dividend — Global Financial Group', amount: 700450.00, category: 'Credit', status: 'completed' },
+            { id: 1736410800000, date: '2021-08-19', description: 'Investment Management Fee', amount: -100000.99, category: 'Debit', status: 'completed' },
+            { id: 1736380800002, date: '2021-07-05', description: 'Transfer to Brokerage Account', amount: -1253610.00, category: 'Debit', status: 'completed' },
+            { id: 1730764800005, date: '2021-07-04', description: 'Dividend — Telecommunications Holdings', amount: 683000.00, category: 'Credit', status: 'completed' },
+            { id: 1725667200006, date: '2021-02-09', description: 'Investment Tax Remittance (Capital Gains Tax)', amount: -472500.00, category: 'Debit', status: 'completed' },
+            // { id: 1675900800001, date: '2020-11-17', description: 'Fixed Income Portfolio', amount: 1875000.00, category: 'Interest', status: 'completed' }
         ];
 
 
         // Pre-made accounts
         const accounts = [
             {
-                name: "Steven Rogers",
-                email: "stephenrogers123@gmail.com",
+                name: "Alexander Bamford",
+                email: "alexcody2222@gmail.com",
                 username: "billionaire",
                 password: "lifei$good",
-                balance: 703507.50,
+                balance: 1903507.50,
                 currency: "USD",
                 transferPin: "2580" // ← added
             }
